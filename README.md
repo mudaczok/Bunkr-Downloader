@@ -1,4 +1,4 @@
-# Bunkr-Downloader
+# Bunkr Downloader
 
 Автономная версия юзерскрипта **Bunkr Album Downloader**.
 
