@@ -7,7 +7,7 @@
 
 1. Установите расширение [Tampermonkey](https://www.tampermonkey.net/) (или другой менеджер юзерскриптов).
 2. Нажмите на прямую ссылку для установки:
-   **[Установить bunkr-album-downloader.user.js]([[[https://raw.githubusercontent.com/<ваш-ник>/<имя-репозитория>/main/bunkr-album-downloader.user.js](https://github.com/mudaczok/Bunkr-Downloader/raw/refs/heads/main/bunkr-downloader.user.js)]**
+   **[Установить bunkr-album-downloader.user.js]([https://raw.githubusercontent.com/mudaczok/Bunkr-Downloader/main/bunkr-album-downloader.user.js]**
 3. Подтвердите установку во всплывающем окне Tampermonkey.
 
 ## Использование
